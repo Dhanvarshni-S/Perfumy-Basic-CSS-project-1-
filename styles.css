@@ -1,0 +1,56 @@
+nav{
+    background-color: black;
+    color: white;
+    padding:10px;
+}
+h1{
+    margin-left: 50px;
+}
+li,ul,h1{
+    display: inline;
+
+}
+li{
+    color:gray;
+    cursor: pointer;
+}
+ul{
+    margin-left: 65%;
+}
+li:hover{
+    color: white;
+}
+input{
+    height: 35px;
+    width:60%;
+    border-radius: 10px;
+}
+.Searchbar{
+    text-align: center;
+    margin-top: 40px;
+}
+.Perfume{
+    border-style: solid;
+    display:inline-block;
+    width: 225px;
+    
+}
+.Products{
+    text-align: center;
+    margin-top: 40px;
+}
+.Perfume:hover{
+    color: white;
+    background-color: black;
+}
+.AboutUs{
+    text-align: center;
+    margin-top: 40px;
+}
+.ContactUs{
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 25px;
+    margin-top: 60px;
+}
